@@ -1,4 +1,4 @@
-# FoodLink 🍲
+# FoodLink 
 
 FoodLink is a web-based platform designed to reduce food waste by connecting food donors with NGOs, shelters, orphanages, and old-age homes.
 
